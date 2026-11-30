@@ -255,6 +255,7 @@ export function LayerControls({
               label="Espacio"
               suffix="px"
               value={layer.underlineOffset}
+              min={-Infinity}
               onChange={(value) => onLayerChange({ underlineOffset: value })}
             />
             <NumberField
